@@ -2,7 +2,8 @@
   "name": "first-code-node-",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "main.js",
+  "type": "module",
   "scripts": {
     "start": "node ./main.js",
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -11,7 +12,7 @@
     "type": "git",
     "url": "git+https://github.com/sophiemusic35-dotcom/First-code-node-.git"
   },
-  "author": "",
+  "author": "Sofia",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/sophiemusic35-dotcom/First-code-node-/issues"
